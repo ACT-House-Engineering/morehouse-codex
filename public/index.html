@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Gargantua WebGPU Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="Interactive black hole simulation"></canvas>
+
+    <section class="panel">
+      <header>
+        <h1>Gargantua</h1>
+        <p id="renderer-status">Renderer: Initializing...</p>
+      </header>
+
+      <label>
+        Mass
+        <input id="mass" type="range" min="0.6" max="2.1" step="0.01" value="1.2" />
+      </label>
+
+      <label>
+        Spin
+        <input id="spin" type="range" min="0" max="1.2" step="0.01" value="0.7" />
+      </label>
+
+      <label>
+        Disk Intensity
+        <input id="disk" type="range" min="0.2" max="2.0" step="0.01" value="1.1" />
+      </label>
+
+      <label>
+        Exposure
+        <input id="exposure" type="range" min="0.6" max="2.8" step="0.01" value="1.5" />
+      </label>
+
+      <button id="reset-view" type="button">Reset View</button>
+    </section>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
